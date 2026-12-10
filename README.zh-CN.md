@@ -30,9 +30,9 @@
 
 ## 开源贡献
 
-### 139 个已合并 PR · 34 个上游项目
+### 150 个已合并 PR · 34 个上游项目
 
-<sub>截至 2026-12-07</sub>
+<sub>截至 2026-12-10</sub>
 
 | 项目 | PR | 代表贡献 |
 | :--- | :---: | :--- |
@@ -41,17 +41,18 @@
 | **[Hugging Face Hub](https://github.com/huggingface/huggingface_hub)**<br>[![Hugging Face Hub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/huggingface/huggingface_hub/stargazers)<br><sub>模型与数据集平台客户端</sub> | **[1](https://github.com/huggingface/huggingface_hub/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 获取仓库元数据失败时正确处理 force_download，避免静默使用缓存。 [#5351](https://github.com/huggingface/huggingface_hub/pull/5351) |
 | **[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)**<br>[![llama-cpp-python stars](https://img.shields.io/github/stars/abetlen/llama-cpp-python?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/abetlen/llama-cpp-python/stargazers)<br><sub>本地模型推理的 Python 接口</sub> | **[2](https://github.com/abetlen/llama-cpp-python/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复磁盘缓存读取和上下文容量相关问题。 [#2436](https://github.com/abetlen/llama-cpp-python/pull/2436) [#2423](https://github.com/abetlen/llama-cpp-python/pull/2423) |
 | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>[![Semantic Kernel stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/microsoft/semantic-kernel/stargazers)<br><sub>Agent 与 AI 编排 SDK</sub> | **[1](https://github.com/microsoft/semantic-kernel/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复异步步骤执行期间的本地流程输入处理。 [#14760](https://github.com/microsoft/semantic-kernel/pull/14760) |
-| **[Pipecat](https://github.com/pipecat-ai/pipecat)**<br>[![Pipecat stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/pipecat-ai/pipecat/stargazers)<br><sub>实时语音与多模态 Agent 框架</sub> | **[1](https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 录制分轨音频时正确将双声道 Agent 输出混为单声道。 [#7194](https://github.com/pipecat-ai/pipecat/pull/7194) |
+| **[Pipecat](https://github.com/pipecat-ai/pipecat)**<br>[![Pipecat stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/pipecat-ai/pipecat/stargazers)<br><sub>实时语音与多模态 Agent 框架</sub> | **[3](https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复音频录制、语音片段长度及图像帧序列化。 [#7194](https://github.com/pipecat-ai/pipecat/pull/7194) [#7193](https://github.com/pipecat-ai/pipecat/pull/7193) [#5880](https://github.com/pipecat-ai/pipecat/pull/5880) |
 | **[DeepEval](https://github.com/confident-ai/deepeval)**<br>[![DeepEval stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/confident-ai/deepeval/stargazers)<br><sub>大模型评测框架</sub> | **[1](https://github.com/confident-ai/deepeval/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 序列化失败时保留已有的数据集导出文件。 [#3791](https://github.com/confident-ai/deepeval/pull/3791) |
 | **[FastEmbed](https://github.com/qdrant/fastembed)**<br>[![FastEmbed stars](https://img.shields.io/github/stars/qdrant/fastembed?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/qdrant/fastembed/stargazers)<br><sub>向量嵌入模型推理</sub> | **[1](https://github.com/qdrant/fastembed/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 合并 miniCOIL 稀疏向量中哈希冲突的索引及权重。 [#881](https://github.com/qdrant/fastembed/pull/881) |
 | **[RTK](https://github.com/rtk-ai/rtk)**<br>[![RTK stars](https://img.shields.io/github/stars/rtk-ai/rtk?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/rtk-ai/rtk/stargazers)<br><sub>开发命令输出压缩工具</sub> | **[2](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 避免已有代理路由时启动多余的守护进程，并说明 Remote Control 的兼容性。 [#5101](https://github.com/rtk-ai/rtk/pull/5101) [#5098](https://github.com/rtk-ai/rtk/pull/5098) |
 | **[MCP Go](https://github.com/mark3labs/mcp-go)**<br>[![MCP Go stars](https://img.shields.io/github/stars/mark3labs/mcp-go?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/mark3labs/mcp-go/stargazers)<br><sub>MCP 的 Go SDK</sub> | **[6](https://github.com/mark3labs/mcp-go/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 让结构体 Schema 正确处理 JSON string 选项。 [#1251](https://github.com/mark3labs/mcp-go/pull/1251) 选择资源处理器前检查模板变量是否匹配。 [#1248](https://github.com/mark3labs/mcp-go/pull/1248) |
+| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP 服务框架</sub> | **[14](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 保留工具 Schema 依赖，修复资源响应与会话同步。 [#640](https://github.com/punkpeye/fastmcp/pull/640) [#558](https://github.com/punkpeye/fastmcp/pull/558) [#552](https://github.com/punkpeye/fastmcp/pull/552) |
 | **[AgentField](https://github.com/Agent-Field/agentfield)**<br>[![AgentField stars](https://img.shields.io/github/stars/Agent-Field/agentfield?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Agent-Field/agentfield/stargazers)<br><sub>Agent 后端框架</sub> | **[28](https://github.com/Agent-Field/agentfield/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 增加 Harness 预检，修复取消清理、流式读取错误和记忆值类型。 [#1069](https://github.com/Agent-Field/agentfield/pull/1069) [#1180](https://github.com/Agent-Field/agentfield/pull/1180) [#1203](https://github.com/Agent-Field/agentfield/pull/1203) [#1199](https://github.com/Agent-Field/agentfield/pull/1199) |
+| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>检索增强生成框架</sub> | **[19](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 校验评测数据和 MCP 历史参数，修复调用取消与重试问题。 [#5085](https://github.com/HKUDS/LightRAG/pull/5085) [#5092](https://github.com/HKUDS/LightRAG/pull/5092) [#4333](https://github.com/HKUDS/LightRAG/pull/4333) [#4404](https://github.com/HKUDS/LightRAG/pull/4404) |
 | **[DeepCode](https://github.com/HKUDS/DeepCode)**<br>[![DeepCode stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepCode/stargazers)<br><sub>研究与编程 Agent</sub> | **[3](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 检测 Paper2Code 工具循环时比较调用参数。 [#299](https://github.com/HKUDS/DeepCode/pull/299) 让 Goal 终端界面测试与执行中的任务同步。 [#298](https://github.com/HKUDS/DeepCode/pull/298) |
 | **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Agent 联网工具</sub> | **[5](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复登录编码、公共检索重复请求和 V2EX 超时回退。 [#925](https://github.com/Panniantong/Agent-Reach/pull/925) [#916](https://github.com/Panniantong/Agent-Reach/pull/916) [#902](https://github.com/Panniantong/Agent-Reach/pull/902) |
 | **[Cline](https://github.com/cline/cline)**<br>[![Cline stars](https://img.shields.io/github/stars/cline/cline?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/cline/cline/stargazers)<br><sub>AI 编程助手</sub> | **[1](https://github.com/cline/cline/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修正 CLI 开发指南中的 Bun 版本要求。 [#15544](https://github.com/cline/cline/pull/15544) |
 | **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI 学习与研究平台</sub> | **[7](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 为停滞的模型流设置超时，并在写入前校验记忆操作。 [#2630](https://github.com/HKUDS/DeepTutor/pull/2630) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
-| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>检索增强生成框架</sub> | **[12](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复队列调用取消、Anthropic 重试次数叠加和智谱客户端清理。 [#4333](https://github.com/HKUDS/LightRAG/pull/4333) [#4404](https://github.com/HKUDS/LightRAG/pull/4404) [#4427](https://github.com/HKUDS/LightRAG/pull/4427) |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**<br>[![Vibe-Trading stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/Vibe-Trading/stargazers)<br><sub>AI 交易 Agent</sub> | **[5](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 Agent 最终回答重试、文档数值证据识别和期权波动率年化。 [#2136](https://github.com/HKUDS/Vibe-Trading/pull/2136) [#2135](https://github.com/HKUDS/Vibe-Trading/pull/2135) [#1753](https://github.com/HKUDS/Vibe-Trading/pull/1753) |
 | **[Crush](https://github.com/charmbracelet/crush)**<br>[![Crush stars](https://img.shields.io/github/stars/charmbracelet/crush?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/charmbracelet/crush/stargazers)<br><sub>终端 AI 编程助手</sub> | **[3](https://github.com/charmbracelet/crush/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 避免浏览器启动器输出覆盖终端界面。 [#4235](https://github.com/charmbracelet/crush/pull/4235) |
 | **[Haystack](https://github.com/deepset-ai/haystack)**<br>[![Haystack stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/deepset-ai/haystack/stargazers)<br><sub>LLM 与 RAG 编排框架</sub> | **[3](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复流水线输入隔离、BM25 并发更新与快照恢复。 [#13619](https://github.com/deepset-ai/haystack/pull/13619) [#13674](https://github.com/deepset-ai/haystack/pull/13674) [#13696](https://github.com/deepset-ai/haystack/pull/13696) |
@@ -61,12 +62,11 @@
 | **[gogcli](https://github.com/openclaw/gogcli)**<br>[![gogcli stars](https://img.shields.io/github/stars/openclaw/gogcli?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openclaw/gogcli/stargazers)<br><sub>Google Workspace 命令行工具</sub> | **[1](https://github.com/openclaw/gogcli/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 在查询日历事件前拒绝无效的时间范围。 [#1298](https://github.com/openclaw/gogcli/pull/1298) |
 | **[AxonHub](https://github.com/looplj/axonhub)**<br>[![AxonHub stars](https://img.shields.io/github/stars/looplj/axonhub?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/looplj/axonhub/stargazers)<br><sub>LLM API 网关</sub> | **[15](https://github.com/looplj/axonhub/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 支持数组通配字段删除，修复 Gemini 多段推理内容与工具调用顺序。 [#2824](https://github.com/looplj/axonhub/pull/2824) [#2831](https://github.com/looplj/axonhub/pull/2831) [#2633](https://github.com/looplj/axonhub/pull/2633) |
 | **[Basic Memory](https://github.com/basicmachines-co/basic-memory)**<br>[![Basic Memory stars](https://img.shields.io/github/stars/basicmachines-co/basic-memory?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/basicmachines-co/basic-memory/stargazers)<br><sub>AI 记忆与知识库</sub> | **[2](https://github.com/basicmachines-co/basic-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复关系解析后的向量索引同步与无效地址的错误处理。 [#1884](https://github.com/basicmachines-co/basic-memory/pull/1884) [#1885](https://github.com/basicmachines-co/basic-memory/pull/1885) |
-| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP 服务框架</sub> | **[12](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复资源模板批量注册及 JSON Schema 2019-09 验证。 [#478](https://github.com/punkpeye/fastmcp/pull/478) [#485](https://github.com/punkpeye/fastmcp/pull/485) |
 | **[OpenLIT](https://github.com/openlit/openlit)**<br>[![OpenLIT stars](https://img.shields.io/github/stars/openlit/openlit?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openlit/openlit/stargazers)<br><sub>Agent 可观测性与评测</sub> | **[1](https://github.com/openlit/openlit/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 增加 OpenCode 集成，接入生命周期、Token 与成本遥测。 [#1591](https://github.com/openlit/openlit/pull/1591) |
 
 <details>
-<summary>展开全部 139 个已合并 PR · 34 个项目</summary>
-<p>PR 数量和项目顺序核实于 2026-12-07。项目顺序由人工结合生态影响力、相关性和贡献内容调整；Star 徽章会自动更新。</p>
+<summary>展开全部 150 个已合并 PR · 34 个项目</summary>
+<p>PR 数量和项目顺序核实于 2026-12-10。项目顺序由人工结合生态影响力、相关性和贡献内容调整；Star 徽章会自动更新。</p>
 <p><strong><a href="https://github.com/huggingface/transformers">Transformers</a> · 1 个 PR</strong></p>
 <ul>
 <li><a href="https://github.com/huggingface/transformers/pull/50616">#50616</a> — 修复 Qwen3 Omni 处理器中的音频参数传递。</li>
@@ -88,8 +88,10 @@
 <ul>
 <li><a href="https://github.com/microsoft/semantic-kernel/pull/14760">#14760</a> — 修复异步步骤执行期间的本地流程输入处理。</li>
 </ul>
-<p><strong><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a> · 1 个 PR</strong></p>
+<p><strong><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a> · 3 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/pipecat-ai/pipecat/pull/7193">#7193</a> — 在语音片段开始时限制前置音频长度。</li>
+<li><a href="https://github.com/pipecat-ai/pipecat/pull/5880">#5880</a> — 在工作进程消息传递中保留图像帧尺寸。</li>
 <li><a href="https://github.com/pipecat-ai/pipecat/pull/7194">#7194</a> — 录制分轨音频时正确将双声道 Agent 输出混为单声道。</li>
 </ul>
 <p><strong><a href="https://github.com/confident-ai/deepeval">DeepEval</a> · 1 个 PR</strong></p>
@@ -113,6 +115,23 @@
 <li><a href="https://github.com/mark3labs/mcp-go/pull/1251">#1251</a> — 让结构体 Schema 正确处理 JSON string 选项。</li>
 <li><a href="https://github.com/mark3labs/mcp-go/pull/1248">#1248</a> — 选择资源处理器前检查模板变量是否匹配。</li>
 <li><a href="https://github.com/mark3labs/mcp-go/pull/1246">#1246</a> — 保存 Schema 缓存前拒绝格式错误的 JSON。</li>
+</ul>
+<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 14 个 PR</strong></p>
+<ul>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/643">#643</a> — 为必填但无字段的表单发送空请求体及正确类型。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/640">#640</a> — 在工具输入 Schema 中保留依赖约束。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/558">#558</a> — 保留 OpenAPI 资源响应中的二进制数据。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/552">#552</a> — 让保留的会话及时同步注册项变更。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/537">#537</a> — 在 EdgeFastMCP 中拒绝格式错误的提示词参数。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/536">#536</a> — 为生成的 OpenAPI 工具增加无请求体的 HEAD 支持。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/496">#496</a> — 逐项编码 OpenAPI 路径数组，同时保留逗号分隔符。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/485">#485</a> — 修复 jsonSchemaAdapter 对 JSON Schema 2019-09 的验证。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/478">#478</a> — 修复批量注册重复资源模板时读取到旧内容的问题。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/477">#477</a> — 批量注册重复工具名时只保留最后一个定义，使工具列表与调用一致。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/476">#476</a> — 按 URI 替换重复资源，保持读取、嵌入与删除的一致性。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/442">#442</a> — 修复必填 JSON 请求体在未传属性时被省略的问题，正确发送空对象。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/434">#434</a> — 停止服务时关闭框架持有的 stdio 会话与传输，覆盖取消执行和初始化失败时的清理。</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/433">#433</a> — 为 OpenAPI 扁平对象路径参数增加 simple 风格的序列化支持。</li>
 </ul>
 <p><strong><a href="https://github.com/Agent-Field/agentfield">AgentField</a> · 28 个 PR</strong></p>
 <ul>
@@ -145,6 +164,28 @@
 <li><a href="https://github.com/Agent-Field/agentfield/pull/1072">#1072</a> — 在不使用 Schema 的 Harness 运行中跳过 Schema 输出目录。</li>
 <li><a href="https://github.com/Agent-Field/agentfield/pull/1069">#1069</a> — 为 TypeScript Agent Harness 增加运行前的 Provider 可用性检查。</li>
 </ul>
+<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 19 个 PR</strong></p>
+<ul>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5098">#5098</a> — 将已关闭的标准输入报告为 CLI 输入错误。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5092">#5092</a> — 在查询状态前拒绝负数的 MCP 流水线历史条数。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5088">#5088</a> — 拒绝带查询或片段分隔符的 CLI 基础地址。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5085">#5085</a> — 在查询前校验评测数据集的必填字段。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5069">#5069</a> — 批量上传前检查文件是否可读。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5027">#5027</a> — 拒绝非有限的轮询间隔和超时时间。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5021">#5021</a> — 保留非空查询响应类型中的空白字符。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4927">#4927</a> — 在相邻代码围栏前结束 Markdown 管道表格解析。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4784">#4784</a> — 处理重排序服务返回的非对象 JSON 响应。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4073">#4073</a> — 避免修改调用方传入的分块配置。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4281">#4281</a> — 保留 LoLLMs 流式输出的空白和 UTF-8 文本。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4427">#4427</a> — 在对话和向量嵌入调用后关闭智谱 SDK 客户端，覆盖重试与取消。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4405">#4405</a> — 拒绝无效的段落分块 sidecar 内容，并提供出错位置。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4404">#4404</a> — 避免 Anthropic SDK 和外层逻辑叠加重试次数。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4402">#4402</a> — 在 Word 编号 ID 继承时正确处理直接设置的列表层级。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4338">#4338</a> — 在关闭开始时拒绝阻塞中的队列提交。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4333">#4333</a> — 在调用方放弃等待时取消正在执行的队列调用。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4354">#4354</a> — 修复大型元数据后的 JPEG 尺寸识别。</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4334">#4334</a> — 避免 Redis 启动检查被拒绝后失效。</li>
+</ul>
 <p><strong><a href="https://github.com/HKUDS/DeepCode">DeepCode</a> · 3 个 PR</strong></p>
 <ul>
 <li><a href="https://github.com/HKUDS/DeepCode/pull/299">#299</a> — 检测 Paper2Code 工具循环时比较调用参数。</li>
@@ -176,21 +217,6 @@
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2288">#2288</a> — 修复输入区遮挡工具菜单，保留定位与交互。</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2042">#2042</a> — 限制会话最新消息查询的读取范围，避免遍历整段历史。</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/1588">#1588</a> — 修复带 models/ 前缀的 Gemini 模型 ID 的视觉能力识别。</li>
-</ul>
-<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 12 个 PR</strong></p>
-<ul>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4927">#4927</a> — 在相邻代码围栏前结束 Markdown 管道表格解析。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4784">#4784</a> — 处理重排序服务返回的非对象 JSON 响应。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4073">#4073</a> — 避免修改调用方传入的分块配置。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4281">#4281</a> — 保留 LoLLMs 流式输出的空白和 UTF-8 文本。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4427">#4427</a> — 在对话和向量嵌入调用后关闭智谱 SDK 客户端，覆盖重试与取消。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4405">#4405</a> — 拒绝无效的段落分块 sidecar 内容，并提供出错位置。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4404">#4404</a> — 避免 Anthropic SDK 和外层逻辑叠加重试次数。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4402">#4402</a> — 在 Word 编号 ID 继承时正确处理直接设置的列表层级。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4338">#4338</a> — 在关闭开始时拒绝阻塞中的队列提交。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4333">#4333</a> — 在调用方放弃等待时取消正在执行的队列调用。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4354">#4354</a> — 修复大型元数据后的 JPEG 尺寸识别。</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4334">#4334</a> — 避免 Redis 启动检查被拒绝后失效。</li>
 </ul>
 <p><strong><a href="https://github.com/CopilotKit/CopilotKit">CopilotKit</a> · 1 个 PR</strong></p>
 <ul>
@@ -273,21 +299,6 @@
 <ul>
 <li><a href="https://github.com/basicmachines-co/basic-memory/pull/1884">#1884</a> — 修复关系前向引用解析后向量索引未同步的问题。</li>
 <li><a href="https://github.com/basicmachines-co/basic-memory/pull/1885">#1885</a> — 将无效的记忆上下文地址返回为 400，避免误报服务端错误。</li>
-</ul>
-<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 12 个 PR</strong></p>
-<ul>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/558">#558</a> — 保留 OpenAPI 资源响应中的二进制数据。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/552">#552</a> — 让保留的会话及时同步注册项变更。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/537">#537</a> — 在 EdgeFastMCP 中拒绝格式错误的提示词参数。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/536">#536</a> — 为生成的 OpenAPI 工具增加无请求体的 HEAD 支持。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/496">#496</a> — 逐项编码 OpenAPI 路径数组，同时保留逗号分隔符。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/485">#485</a> — 修复 jsonSchemaAdapter 对 JSON Schema 2019-09 的验证。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/478">#478</a> — 修复批量注册重复资源模板时读取到旧内容的问题。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/477">#477</a> — 批量注册重复工具名时只保留最后一个定义，使工具列表与调用一致。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/476">#476</a> — 按 URI 替换重复资源，保持读取、嵌入与删除的一致性。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/442">#442</a> — 修复必填 JSON 请求体在未传属性时被省略的问题，正确发送空对象。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/434">#434</a> — 停止服务时关闭框架持有的 stdio 会话与传输，覆盖取消执行和初始化失败时的清理。</li>
-<li><a href="https://github.com/punkpeye/fastmcp/pull/433">#433</a> — 为 OpenAPI 扁平对象路径参数增加 simple 风格的序列化支持。</li>
 </ul>
 <p><strong><a href="https://github.com/jhaizhou-ops/S2Arm">S2Arm</a> · 1 个 PR</strong></p>
 <ul>
