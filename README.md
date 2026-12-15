@@ -30,29 +30,31 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 
 ## Open-source contributions
 
-### 150 merged PRs · 34 upstream projects
+### 176 merged PRs · 36 upstream projects
 
-<sub>As of 2026-12-10</sub>
+<sub>As of 2026-12-16</sub>
 
 | Project | PRs | Selected contributions |
 | :--- | :---: | :--- |
 | **[Transformers](https://github.com/huggingface/transformers)**<br>[![Transformers stars](https://img.shields.io/github/stars/huggingface/transformers?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/huggingface/transformers/stargazers)<br><sub>Model architectures and tooling</sub> | **[1](https://github.com/huggingface/transformers/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Forwarded audio options correctly in the Qwen3 Omni processor. [#50616](https://github.com/huggingface/transformers/pull/50616) |
+| **[Tokenizers](https://github.com/huggingface/tokenizers)**<br>[![Tokenizers stars](https://img.shields.io/github/stars/huggingface/tokenizers?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/huggingface/tokenizers/stargazers)<br><sub>Tokenizer library</sub> | **[1](https://github.com/huggingface/tokenizers/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Documented how added tokens match at word boundaries. [#2855](https://github.com/huggingface/tokenizers/pull/2855) |
 | **[Sentence Transformers](https://github.com/huggingface/sentence-transformers)**<br>[![Sentence Transformers stars](https://img.shields.io/github/stars/huggingface/sentence-transformers?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/huggingface/sentence-transformers/stargazers)<br><sub>Text embedding and reranking models</sub> | **[1](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Prevented concurrent inference calls from sharing a process pool. [#4356](https://github.com/huggingface/sentence-transformers/pull/4356) |
 | **[Hugging Face Hub](https://github.com/huggingface/huggingface_hub)**<br>[![Hugging Face Hub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/huggingface/huggingface_hub/stargazers)<br><sub>Model and dataset hub client</sub> | **[1](https://github.com/huggingface/huggingface_hub/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Honored force_download when repository metadata cannot be fetched. [#5351](https://github.com/huggingface/huggingface_hub/pull/5351) |
+| **[FastEmbed](https://github.com/qdrant/fastembed)**<br>[![FastEmbed stars](https://img.shields.io/github/stars/qdrant/fastembed?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/qdrant/fastembed/stargazers)<br><sub>Embedding model inference</sub> | **[2](https://github.com/qdrant/fastembed/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed miniCOIL sparse index collisions and EXIF-aware JPEG sizing. [#881](https://github.com/qdrant/fastembed/pull/881) [#911](https://github.com/qdrant/fastembed/pull/911) |
 | **[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)**<br>[![llama-cpp-python stars](https://img.shields.io/github/stars/abetlen/llama-cpp-python?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/abetlen/llama-cpp-python/stargazers)<br><sub>Python bindings for local inference</sub> | **[2](https://github.com/abetlen/llama-cpp-python/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed disk-cache reuse and context-capacity buffer sizing. [#2436](https://github.com/abetlen/llama-cpp-python/pull/2436) [#2423](https://github.com/abetlen/llama-cpp-python/pull/2423) |
+| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>Retrieval-augmented generation</sub> | **[28](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Improved retrieval evaluation checks, Ollama streaming retries, and PowerPoint extraction. [#5127](https://github.com/HKUDS/LightRAG/pull/5127) [#5137](https://github.com/HKUDS/LightRAG/pull/5137) [#5175](https://github.com/HKUDS/LightRAG/pull/5175) |
 | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>[![Semantic Kernel stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/microsoft/semantic-kernel/stargazers)<br><sub>Agent and AI orchestration SDK</sub> | **[1](https://github.com/microsoft/semantic-kernel/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed local process input handling during asynchronous step execution. [#14760](https://github.com/microsoft/semantic-kernel/pull/14760) |
 | **[Pipecat](https://github.com/pipecat-ai/pipecat)**<br>[![Pipecat stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/pipecat-ai/pipecat/stargazers)<br><sub>Real-time voice and multimodal agents</sub> | **[3](https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed audio recording, speech segment limits, and image frame serialization. [#7194](https://github.com/pipecat-ai/pipecat/pull/7194) [#7193](https://github.com/pipecat-ai/pipecat/pull/7193) [#5880](https://github.com/pipecat-ai/pipecat/pull/5880) |
+| **[ViMax](https://github.com/HKUDS/ViMax)**<br>[![ViMax stars](https://img.shields.io/github/stars/HKUDS/ViMax?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/ViMax/stargazers)<br><sub>Agentic video generation</sub> | **[2](https://github.com/HKUDS/ViMax/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed incomplete media downloads and preserved storyboard text during JSON repair. [#99](https://github.com/HKUDS/ViMax/pull/99) [#98](https://github.com/HKUDS/ViMax/pull/98) |
 | **[DeepEval](https://github.com/confident-ai/deepeval)**<br>[![DeepEval stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/confident-ai/deepeval/stargazers)<br><sub>LLM evaluation framework</sub> | **[1](https://github.com/confident-ai/deepeval/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Preserved existing dataset exports when serialization fails. [#3791](https://github.com/confident-ai/deepeval/pull/3791) |
-| **[FastEmbed](https://github.com/qdrant/fastembed)**<br>[![FastEmbed stars](https://img.shields.io/github/stars/qdrant/fastembed?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/qdrant/fastembed/stargazers)<br><sub>Embedding model inference</sub> | **[1](https://github.com/qdrant/fastembed/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Merged colliding miniCOIL sparse indices and their weights. [#881](https://github.com/qdrant/fastembed/pull/881) |
 | **[RTK](https://github.com/rtk-ai/rtk)**<br>[![RTK stars](https://img.shields.io/github/stars/rtk-ai/rtk?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/rtk-ai/rtk/stargazers)<br><sub>Token-efficient developer CLI</sub> | **[2](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Avoided starting an unused proxy daemon and clarified Remote Control compatibility. [#5101](https://github.com/rtk-ai/rtk/pull/5101) [#5098](https://github.com/rtk-ai/rtk/pull/5098) |
+| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP server framework</sub> | **[24](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed OpenAPI resource cancellation, schema handling, and session readiness. [#651](https://github.com/punkpeye/fastmcp/pull/651) [#658](https://github.com/punkpeye/fastmcp/pull/658) [#648](https://github.com/punkpeye/fastmcp/pull/648) |
 | **[MCP Go](https://github.com/mark3labs/mcp-go)**<br>[![MCP Go stars](https://img.shields.io/github/stars/mark3labs/mcp-go?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/mark3labs/mcp-go/stargazers)<br><sub>Go SDK for MCP</sub> | **[6](https://github.com/mark3labs/mcp-go/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Honored JSON string options in struct schemas. [#1251](https://github.com/mark3labs/mcp-go/pull/1251) Rejected unmatched resource-template variables before handler selection. [#1248](https://github.com/mark3labs/mcp-go/pull/1248) |
-| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP server framework</sub> | **[14](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Preserved tool schema dependencies and fixed resource and session handling. [#640](https://github.com/punkpeye/fastmcp/pull/640) [#558](https://github.com/punkpeye/fastmcp/pull/558) [#552](https://github.com/punkpeye/fastmcp/pull/552) |
 | **[AgentField](https://github.com/Agent-Field/agentfield)**<br>[![AgentField stars](https://img.shields.io/github/stars/Agent-Field/agentfield?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Agent-Field/agentfield/stargazers)<br><sub>Agent backend framework</sub> | **[28](https://github.com/Agent-Field/agentfield/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Added harness preflight and fixed cancellation cleanup, streaming errors, and memory value types. [#1069](https://github.com/Agent-Field/agentfield/pull/1069) [#1180](https://github.com/Agent-Field/agentfield/pull/1180) [#1203](https://github.com/Agent-Field/agentfield/pull/1203) [#1199](https://github.com/Agent-Field/agentfield/pull/1199) |
-| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>Retrieval-augmented generation</sub> | **[19](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Validated evaluation datasets and MCP history; fixed query cancellation and retries. [#5085](https://github.com/HKUDS/LightRAG/pull/5085) [#5092](https://github.com/HKUDS/LightRAG/pull/5092) [#4333](https://github.com/HKUDS/LightRAG/pull/4333) [#4404](https://github.com/HKUDS/LightRAG/pull/4404) |
 | **[DeepCode](https://github.com/HKUDS/DeepCode)**<br>[![DeepCode stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepCode/stargazers)<br><sub>Research and coding agents</sub> | **[3](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Compared tool arguments when detecting Paper2Code loops. [#299](https://github.com/HKUDS/DeepCode/pull/299) Synchronized the Goal TUI test with an active turn. [#298](https://github.com/HKUDS/DeepCode/pull/298) |
 | **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Web access for agents</sub> | **[5](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed login encoding, duplicate fallback requests, and V2EX timeout recovery. [#925](https://github.com/Panniantong/Agent-Reach/pull/925) [#916](https://github.com/Panniantong/Agent-Reach/pull/916) [#902](https://github.com/Panniantong/Agent-Reach/pull/902) |
 | **[Cline](https://github.com/cline/cline)**<br>[![Cline stars](https://img.shields.io/github/stars/cline/cline?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/cline/cline/stargazers)<br><sub>AI coding agent</sub> | **[1](https://github.com/cline/cline/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Aligned CLI setup guidance with the pinned Bun version. [#15544](https://github.com/cline/cline/pull/15544) |
-| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI learning and research platform</sub> | **[7](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Bounded stalled model streams and validated memory operations before writing. [#2630](https://github.com/HKUDS/DeepTutor/pull/2630) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
+| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI learning and research platform</sub> | **[8](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed stream timeouts for research reports and validation of memory operations. [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**<br>[![Vibe-Trading stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/Vibe-Trading/stargazers)<br><sub>AI trading agent</sub> | **[5](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed final-answer retry, document-number grounding, and options-volatility annualization. [#2136](https://github.com/HKUDS/Vibe-Trading/pull/2136) [#2135](https://github.com/HKUDS/Vibe-Trading/pull/2135) [#1753](https://github.com/HKUDS/Vibe-Trading/pull/1753) |
 | **[Crush](https://github.com/charmbracelet/crush)**<br>[![Crush stars](https://img.shields.io/github/stars/charmbracelet/crush?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/charmbracelet/crush/stargazers)<br><sub>Terminal-based AI coding agent</sub> | **[3](https://github.com/charmbracelet/crush/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Kept browser-launcher output from overwriting the terminal UI. [#4235](https://github.com/charmbracelet/crush/pull/4235) |
 | **[Haystack](https://github.com/deepset-ai/haystack)**<br>[![Haystack stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/deepset-ai/haystack/stargazers)<br><sub>LLM and RAG orchestration framework</sub> | **[3](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed pipeline input isolation, concurrent BM25 updates, and snapshot restoration. [#13619](https://github.com/deepset-ai/haystack/pull/13619) [#13674](https://github.com/deepset-ai/haystack/pull/13674) [#13696](https://github.com/deepset-ai/haystack/pull/13696) |
@@ -65,11 +67,15 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 | **[OpenLIT](https://github.com/openlit/openlit)**<br>[![OpenLIT stars](https://img.shields.io/github/stars/openlit/openlit?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openlit/openlit/stargazers)<br><sub>Agent observability and evaluation</sub> | **[1](https://github.com/openlit/openlit/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Added OpenCode lifecycle, token and cost telemetry. [#1591](https://github.com/openlit/openlit/pull/1591) |
 
 <details>
-<summary>View all 150 merged PRs across 34 projects</summary>
-<p>PR counts and project order checked on 2026-12-10. Project order is curated by ecosystem impact, relevance, and contribution; star badges update automatically.</p>
+<summary>View all 176 merged PRs across 36 projects</summary>
+<p>PR counts and project order checked on 2026-12-16. Project order is curated by ecosystem impact, relevance, and contribution; star badges update automatically.</p>
 <p><strong><a href="https://github.com/huggingface/transformers">Transformers</a> · 1 merged</strong></p>
 <ul>
 <li><a href="https://github.com/huggingface/transformers/pull/50616">#50616</a> — Forwarded audio options correctly in the Qwen3 Omni processor.</li>
+</ul>
+<p><strong><a href="https://github.com/huggingface/tokenizers">Tokenizers</a> · 1 merged</strong></p>
+<ul>
+<li><a href="https://github.com/huggingface/tokenizers/pull/2855">#2855</a> — Documented word boundaries for added tokens and their effect on WordLevel tokenization.</li>
 </ul>
 <p><strong><a href="https://github.com/huggingface/sentence-transformers">Sentence Transformers</a> · 1 merged</strong></p>
 <ul>
@@ -79,10 +85,46 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <ul>
 <li><a href="https://github.com/huggingface/huggingface_hub/pull/5351">#5351</a> — Honored force_download when repository metadata cannot be fetched.</li>
 </ul>
+<p><strong><a href="https://github.com/qdrant/fastembed">FastEmbed</a> · 2 merged</strong></p>
+<ul>
+<li><a href="https://github.com/qdrant/fastembed/pull/911">#911</a> — Accounted for EXIF orientation when sizing JPEG draft decoding.</li>
+<li><a href="https://github.com/qdrant/fastembed/pull/881">#881</a> — Merged colliding miniCOIL sparse indices and their weights.</li>
+</ul>
 <p><strong><a href="https://github.com/abetlen/llama-cpp-python">llama-cpp-python</a> · 2 merged</strong></p>
 <ul>
 <li><a href="https://github.com/abetlen/llama-cpp-python/pull/2436">#2436</a> — Sized Python buffers to the actual native context capacity.</li>
 <li><a href="https://github.com/abetlen/llama-cpp-python/pull/2423">#2423</a> — Kept disk-cache entries available after lookup.</li>
+</ul>
+<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 28 merged</strong></p>
+<ul>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5210">#5210</a> — Rejected non-boolean document cleanup flags before sending a request.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5175">#5175</a> — Preserved chart titles in legacy PowerPoint extraction.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5170">#5170</a> — Preserved earlier batch upload results when an error response could not be decoded.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5154">#5154</a> — Preserved structured API errors when using a caller-supplied aiohttp session.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5149">#5149</a> — Clarified which CLI options apply to query and retrieve.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5137">#5137</a> — Applied Ollama retry handling before the first streaming chunk.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5131">#5131</a> — Stopped Kubernetes installers when the LightRAG rollout fails.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5129">#5129</a> — Protected evaluation inputs from being overwritten by comparison output.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5127">#5127</a> — Validated offline retrieval expectations before computing metrics.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5098">#5098</a> — Reported closed standard input as a CLI input error.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5092">#5092</a> — Rejected negative MCP pipeline history counts before fetching status.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5088">#5088</a> — Rejected base URLs with query or fragment delimiters.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5085">#5085</a> — Validated required evaluation dataset fields before querying.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5069">#5069</a> — Checked file readability before batch uploads.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5027">#5027</a> — Rejected non-finite polling intervals and timeouts.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5021">#5021</a> — Preserved non-blank query response-type whitespace.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4927">#4927</a> — Stopped Markdown pipe tables before adjacent code fences.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4784">#4784</a> — Handled non-object JSON responses from reranking providers.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4073">#4073</a> — Avoided mutating caller-owned chunker configuration.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4281">#4281</a> — Preserved whitespace and incremental UTF-8 text in LoLLMs streams.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4427">#4427</a> — Closed Zhipu SDK clients after chat and embedding calls, including retries and cancellation.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4405">#4405</a> — Rejected invalid paragraph-chunk sidecar content with actionable error locations.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4404">#4404</a> — Avoided multiplying Anthropic SDK retry attempts.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4402">#4402</a> — Honored direct list levels when Word numbering IDs are inherited.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4338">#4338</a> — Rejected blocked queue submissions when shutdown begins.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4333">#4333</a> — Cancelled in-flight queue calls when their callers abandon them.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4354">#4354</a> — Detected JPEG dimensions beyond large metadata segments.</li>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/4334">#4334</a> — Kept the Redis eviction-policy guard active after rejected startup.</li>
 </ul>
 <p><strong><a href="https://github.com/microsoft/semantic-kernel">Semantic Kernel</a> · 1 merged</strong></p>
 <ul>
@@ -94,30 +136,32 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <li><a href="https://github.com/pipecat-ai/pipecat/pull/5880">#5880</a> — Preserved image frame dimensions across worker buses.</li>
 <li><a href="https://github.com/pipecat-ai/pipecat/pull/7194">#7194</a> — Downmixed stereo bot audio when recording separate tracks.</li>
 </ul>
+<p><strong><a href="https://github.com/HKUDS/ViMax">ViMax</a> · 2 merged</strong></p>
+<ul>
+<li><a href="https://github.com/HKUDS/ViMax/pull/99">#99</a> — Prevented interrupted downloads from leaving partial media files or overwriting complete shots.</li>
+<li><a href="https://github.com/HKUDS/ViMax/pull/98">#98</a> — Preserved quoted storyboard text when repairing trailing JSON commas.</li>
+</ul>
 <p><strong><a href="https://github.com/confident-ai/deepeval">DeepEval</a> · 1 merged</strong></p>
 <ul>
 <li><a href="https://github.com/confident-ai/deepeval/pull/3791">#3791</a> — Preserved existing dataset exports when serialization fails.</li>
-</ul>
-<p><strong><a href="https://github.com/qdrant/fastembed">FastEmbed</a> · 1 merged</strong></p>
-<ul>
-<li><a href="https://github.com/qdrant/fastembed/pull/881">#881</a> — Merged colliding miniCOIL sparse indices and their weights.</li>
 </ul>
 <p><strong><a href="https://github.com/rtk-ai/rtk">RTK</a> · 2 merged</strong></p>
 <ul>
 <li><a href="https://github.com/rtk-ai/rtk/pull/5101">#5101</a> — Skipped starting an unused RTK daemon when an alternate agent route is already configured.</li>
 <li><a href="https://github.com/rtk-ai/rtk/pull/5098">#5098</a> — Explained Claude Code Remote Control compatibility and recovery in proxy setup.</li>
 </ul>
-<p><strong><a href="https://github.com/mark3labs/mcp-go">MCP Go</a> · 6 merged</strong></p>
+<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 24 merged</strong></p>
 <ul>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1341">#1341</a> — Used current decoded tool arguments for getters, binding, and serialization.</li>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1308">#1308</a> — Preserved MCP header bindings beside boolean schema properties.</li>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1279">#1279</a> — Handled SSE fields without a colon.</li>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1251">#1251</a> — Honored JSON string options in struct schemas.</li>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1248">#1248</a> — Rejected unmatched resource-template variables before handler selection.</li>
-<li><a href="https://github.com/mark3labs/mcp-go/pull/1246">#1246</a> — Rejected malformed JSON before saving schema caches.</li>
-</ul>
-<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 14 merged</strong></p>
-<ul>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/669">#669</a> — Kept OpenAPI GETs callable as tools when parameters cannot be represented in URI templates.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/660">#660</a> — Used OpenAPI operation descriptions when summaries are absent.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/659">#659</a> — Fixed the undefined URL in the tool logging example.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/658">#658</a> — Preserved pattern-based properties in OpenAPI JSON bodies.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/655">#655</a> — Identified invalid property names in schema error paths.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/651">#651</a> — Cancelled upstream HTTP calls when MCP resource reads were interrupted.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/649">#649</a> — Included unevaluated property names in validation error paths.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/648">#648</a> — Ended pending readiness waits when a session closed.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/646">#646</a> — Preserved metadata from prompt loaders.</li>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/645">#645</a> — Forwarded previously resolved arguments to completion callbacks.</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/643">#643</a> — Sent empty required form bodies with the correct media type.</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/640">#640</a> — Preserved schema dependencies in advertised tool input schemas.</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/558">#558</a> — Preserved binary bytes in OpenAPI resource responses.</li>
@@ -132,6 +176,15 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <li><a href="https://github.com/punkpeye/fastmcp/pull/442">#442</a> — Sent an empty JSON object for required request bodies when no properties are supplied.</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/434">#434</a> — Closed framework-owned stdio sessions and transports on stop, including cancellation and setup-failure cleanup.</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/433">#433</a> — Added OpenAPI simple-style serialization for flat object path parameters.</li>
+</ul>
+<p><strong><a href="https://github.com/mark3labs/mcp-go">MCP Go</a> · 6 merged</strong></p>
+<ul>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1341">#1341</a> — Used current decoded tool arguments for getters, binding, and serialization.</li>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1308">#1308</a> — Preserved MCP header bindings beside boolean schema properties.</li>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1279">#1279</a> — Handled SSE fields without a colon.</li>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1251">#1251</a> — Honored JSON string options in struct schemas.</li>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1248">#1248</a> — Rejected unmatched resource-template variables before handler selection.</li>
+<li><a href="https://github.com/mark3labs/mcp-go/pull/1246">#1246</a> — Rejected malformed JSON before saving schema caches.</li>
 </ul>
 <p><strong><a href="https://github.com/Agent-Field/agentfield">AgentField</a> · 28 merged</strong></p>
 <ul>
@@ -164,28 +217,6 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <li><a href="https://github.com/Agent-Field/agentfield/pull/1072">#1072</a> — Skipped schema output directories when harness runs do not use a schema.</li>
 <li><a href="https://github.com/Agent-Field/agentfield/pull/1069">#1069</a> — Added provider availability checks before TypeScript agent harness runs.</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 19 merged</strong></p>
-<ul>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5098">#5098</a> — Reported closed standard input as a CLI input error.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5092">#5092</a> — Rejected negative MCP pipeline history counts before fetching status.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5088">#5088</a> — Rejected base URLs with query or fragment delimiters.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5085">#5085</a> — Validated required evaluation dataset fields before querying.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5069">#5069</a> — Checked file readability before batch uploads.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5027">#5027</a> — Rejected non-finite polling intervals and timeouts.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/5021">#5021</a> — Preserved non-blank query response-type whitespace.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4927">#4927</a> — Stopped Markdown pipe tables before adjacent code fences.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4784">#4784</a> — Handled non-object JSON responses from reranking providers.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4073">#4073</a> — Avoided mutating caller-owned chunker configuration.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4281">#4281</a> — Preserved whitespace and incremental UTF-8 text in LoLLMs streams.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4427">#4427</a> — Closed Zhipu SDK clients after chat and embedding calls, including retries and cancellation.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4405">#4405</a> — Rejected invalid paragraph-chunk sidecar content with actionable error locations.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4404">#4404</a> — Avoided multiplying Anthropic SDK retry attempts.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4402">#4402</a> — Honored direct list levels when Word numbering IDs are inherited.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4338">#4338</a> — Rejected blocked queue submissions when shutdown begins.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4333">#4333</a> — Cancelled in-flight queue calls when their callers abandon them.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4354">#4354</a> — Detected JPEG dimensions beyond large metadata segments.</li>
-<li><a href="https://github.com/HKUDS/LightRAG/pull/4334">#4334</a> — Kept the Redis eviction-policy guard active after rejected startup.</li>
-</ul>
 <p><strong><a href="https://github.com/HKUDS/DeepCode">DeepCode</a> · 3 merged</strong></p>
 <ul>
 <li><a href="https://github.com/HKUDS/DeepCode/pull/299">#299</a> — Compared tool arguments when detecting Paper2Code loops.</li>
@@ -208,8 +239,9 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <ul>
 <li><a href="https://github.com/cline/cline/pull/15544">#15544</a> — Corrected the CLI development guide to reference the repository-pinned Bun version.</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 7 merged</strong></p>
+<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 8 merged</strong></p>
 <ul>
+<li><a href="https://github.com/HKUDS/DeepTutor/pull/3458">#3458</a> — Applied the configured stream idle timeout while generating research report prose.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2642">#2642</a> — Rejected multiline memory operations before they could corrupt stored entries.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2630">#2630</a> — Added idle timeouts to stalled labeled-step model streams and closed acquired streams.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2379">#2379</a> — Reported unsupported source-only RAG scope instead of silently dropping it.</li>
@@ -308,8 +340,10 @@ Email · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 <ul>
 <li><a href="https://github.com/openlit/openlit/pull/1591">#1591</a> — Added OpenCode integration with lifecycle telemetry, token/cost accounting, and bounded non-blocking event delivery.</li>
 </ul>
-<p><strong><a href="https://github.com/samanhappy/mcphub">MCPHub</a> · 3 merged</strong></p>
+<p><strong><a href="https://github.com/samanhappy/mcphub">MCPHub</a> · 5 merged</strong></p>
 <ul>
+<li><a href="https://github.com/samanhappy/mcphub/pull/1814">#1814</a> — Resolved escaped definition names when exporting OpenAPI schemas.</li>
+<li><a href="https://github.com/samanhappy/mcphub/pull/1789">#1789</a> — Rejected an empty JSON argument flag before calling an MCP tool.</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1392">#1392</a> — Parsed complete numeric tool parameters instead of accepting truncated prefixes.</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1315">#1315</a> — Matched both Windows and POSIX paths in the jose test transform so affected suites can load.</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1314">#1314</a> — Fixed MCPB installation on Windows by keeping the rename destination absent before moving the extracted bundle.</li>
