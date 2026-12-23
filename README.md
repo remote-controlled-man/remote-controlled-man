@@ -4,40 +4,31 @@
   <a href="#user-content-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-projects-en-dark-v16.svg"><img src="./assets/key-projects-en-light-v16.svg" width="115" alt="Projects"></picture></a>&nbsp;<a href="#user-content-open-source-contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-opensource-en-dark-v16.svg"><img src="./assets/key-opensource-en-light-v16.svg" width="115" alt="Open source"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/steven-sidi-huang/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-linkedin-en-dark-v16.svg"><img src="./assets/key-linkedin-en-light-v16.svg" width="115" alt="LinkedIn"></picture></a>&nbsp;<a href="./README.zh-CN.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-language-en-dark-v16.svg"><img src="./assets/key-language-en-light-v16.svg" width="115" alt="简体中文"></picture></a>
 </p>
 
-I'm a computer science master's student at the University of Hong Kong and an intern at [Ant Group](https://www.antgroup.com/). I previously interned at [Cybopal](https://cybopal.com/) and [Kuaishou](https://www.kuaishou.com/). I work on agent evaluation and tool use. I recently tested [whether a coding agent’s recap is worth the extra model calls](https://remote-controlled-man.github.io/blog/agent-rsi/).
+I’m Steven, a master’s student in computer science at HKU. I build tools for AI agents and fix bugs in open-source projects. Sometimes I dig up old bugs and ask Codex to fix them again. That’s how I tested [whether changing a few lines of debugging advice actually helped](https://remote-controlled-man.github.io/blog/skillfit-upgrade/).
 
 **[Personal website ↗](https://remote-controlled-man.github.io/)**  ·  [Arcade mode](https://remote-controlled-man.github.io/arcade/)    [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 
 ## Projects
 
 <table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/skillfit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skillfit-en-dark-v17.svg"><img src="./assets/project-skillfit-en-light-v17.svg" width="470" alt="skillfit"></picture></a>
-<p>Run two versions of a Skill on the same tasks in Codex CLI, Claude Code, or Kimi Code. See which tasks started failing and compare time and token use for each one.</p>
+<p>Compare two Skill versions on the same set of coding tasks.</p>
 <p><a href="https://github.com/remote-controlled-man/skillfit/blob/main/benches/contrib/oss-mcp-use-utf8/README.md">Case study</a>  ·  <a href="https://github.com/remote-controlled-man/skillfit/blob/main/docs/reference/metrics.md">Methodology</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/opencode-mcp-output"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-replyfold-en-dark-v17.svg"><img src="./assets/project-replyfold-en-light-v17.svg" width="470" alt="Replyfold"></picture></a>
-<p><a href="https://github.com/remote-controlled-man/mcp-output-probe">MCP Output Probe</a> shows what reaches the model. In an OpenCode chart test, Direct lost the JSON and Code Mode lost the SVG text. Replyfold preserved both alongside the PNG.</p>
-<p><a href="https://github.com/remote-controlled-man/mcp-output-probe/blob/main/examples/compatibility.md">Client comparison</a>  ·  <a href="https://github.com/remote-controlled-man/opencode-mcp-output/blob/main/docs/real-tools.md">Chart example</a></p>
+<p>Keep MCP text, images and JSON together in OpenCode.</p>
+<p><a href="https://github.com/remote-controlled-man/mcp-output-probe/blob/main/examples/compatibility.md">Client tests</a>  ·  <a href="https://github.com/remote-controlled-man/opencode-mcp-output/blob/main/docs/real-tools.md">Demo</a>  ·  <a href="https://github.com/remote-controlled-man/mcp-output-probe" title="MCP Output Probe">Probe</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/roborundiff"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-roborundiff-en-dark-v17.svg"><img src="./assets/project-roborundiff-en-light-v17.svg" width="470" alt="RoboRunDiff"></picture></a>
-<p>Pair robot evaluation logs by starting scenario to find regressions. In one shoe placement task, both runs scored zero, but the second agent reported success.</p>
-<p><a href="https://github.com/remote-controlled-man/roborundiff#quick-start">Offline demo</a>  ·  <a href="https://github.com/remote-controlled-man/roborundiff/blob/main/docs/evidence.md">Reproduce 3,200 pairs</a></p>
+<p>Compare robot runs and flag tasks wrongly marked as done.</p>
+<p><a href="https://github.com/remote-controlled-man/roborundiff#quick-start">Offline demo</a>  ·  <a href="https://github.com/remote-controlled-man/roborundiff/blob/main/docs/evidence.md">3,200 run pairs</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/device-agent-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-arena-en-dark-v17.svg"><img src="./assets/project-arena-en-light-v17.svg" width="470" alt="DeviceAgent Arena"></picture></a>
-<p>Simulate device controls with instructions in Chinese. After a timeout, does the agent check the device state or repeat the command? The harness grades both the sequence of actions and the final state.</p>
+<p>After a timeout, does the agent check the device or retry?</p>
 <p><a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/V2_7_LAYERED_EXPERIMENT_REPORT.md">Experiment report</a>  ·  <a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/REPRODUCING_V2_7.md">Reproduce</a></p>
 </td></tr>
 </table>

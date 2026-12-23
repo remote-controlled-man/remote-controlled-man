@@ -4,40 +4,31 @@
   <a href="#user-content-项目"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-projects-zh-dark-v16.svg"><img src="./assets/key-projects-zh-light-v16.svg" width="115" alt="项目"></picture></a>&nbsp;<a href="#user-content-开源贡献"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-opensource-zh-dark-v16.svg"><img src="./assets/key-opensource-zh-light-v16.svg" width="115" alt="开源贡献"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/steven-sidi-huang/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-linkedin-zh-dark-v16.svg"><img src="./assets/key-linkedin-zh-light-v16.svg" width="115" alt="LinkedIn"></picture></a>&nbsp;<a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-language-zh-dark-v16.svg"><img src="./assets/key-language-zh-light-v16.svg" width="115" alt="English"></picture></a>
 </p>
 
-我在香港大学读计算机科学硕士，目前在[蚂蚁集团](https://www.antgroup.com/)实习，之前在[细胞壁（Cybopal）](https://cybopal.com/)和[快手](https://www.kuaishou.com/)实习过。我主要做 Agent 的工具调用和评测。最近在试[让编程 Agent 给下一次任务留笔记](https://remote-controlled-man.github.io/zh/blog/agent-rsi/)，看看算上写笔记的开销，总共能不能少调几次模型。
+我是 Steven，在港大读计算机科学硕士。平时给 AI Agent 写点工具，也给开源项目修 bug。有时候我还会把已经修好的 bug 翻出来，让 Codex 再修一遍，看看[改几行调试指令到底有没有用](https://remote-controlled-man.github.io/zh/blog/skillfit-upgrade/)。
 
 **[个人网站 ↗](https://remote-controlled-man.github.io/zh/)**  ·  [街机版](https://remote-controlled-man.github.io/zh/arcade/)    [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 
 ## 项目
 
 <table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/skillfit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skillfit-zh-dark-v17.svg"><img src="./assets/project-skillfit-zh-light-v17.svg" width="470" alt="skillfit"></picture></a>
-<p>在 Codex CLI、Claude Code 或 Kimi Code 里用新旧两版 Skill 跑同一批任务，找出原本能通过、改完却失败的任务，逐题对比耗时和 Token 用量。</p>
+<p>用新旧两版 Skill 跑同一批编程任务，看看哪些题改完反而做错了。</p>
 <p><a href="https://github.com/remote-controlled-man/skillfit/blob/main/benches/contrib/oss-mcp-use-utf8/README.md">复现案例</a>  ·  <a href="https://github.com/remote-controlled-man/skillfit/blob/main/docs/reference/metrics.md">评测方法</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/opencode-mcp-output"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-replyfold-zh-dark-v17.svg"><img src="./assets/project-replyfold-zh-light-v17.svg" width="470" alt="Replyfold"></picture></a>
-<p><a href="https://github.com/remote-controlled-man/mcp-output-probe">MCP Output Probe</a> 能查出模型收到了哪些工具输出。在 OpenCode 的图表测试里，Direct 漏了 JSON，Code Mode 漏了 SVG 文本。Replyfold 让两种模式都能传齐文字、图片和 JSON。</p>
-<p><a href="https://github.com/remote-controlled-man/mcp-output-probe/blob/main/examples/compatibility.md">客户端对比</a>  ·  <a href="https://github.com/remote-controlled-man/opencode-mcp-output/blob/main/docs/real-tools.md">图表实测</a></p>
+<p>让 OpenCode 把文字、图片和 JSON 一起交给模型。</p>
+<p><a href="https://github.com/remote-controlled-man/mcp-output-probe/blob/main/examples/compatibility.md">客户端对比</a>  ·  <a href="https://github.com/remote-controlled-man/opencode-mcp-output/blob/main/docs/real-tools.md">图表示例</a>  ·  <a href="https://github.com/remote-controlled-man/mcp-output-probe" title="MCP Output Probe">Probe</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/roborundiff"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-roborundiff-zh-dark-v17.svg"><img src="./assets/project-roborundiff-zh-light-v17.svg" width="470" alt="RoboRunDiff"></picture></a>
-<p>把两次机器人评测的日志按起始场景配对，找出哪些任务退步了。比如两次摆鞋都得了零分，第二次 Agent 却报告自己成功了。</p>
+<p>对比同一场景下的机器人日志，找出没做成却报了成功的任务。</p>
 <p><a href="https://github.com/remote-controlled-man/roborundiff/blob/main/README.zh-CN.md#快速体验">离线演示</a>  ·  <a href="https://github.com/remote-controlled-man/roborundiff/blob/main/docs/evidence.md">复算 3,200 对记录</a></p>
 </td></tr>
-</table>
-
-<table>
-<tr><td width="100%">
+<tr><td width="960" height="162">
 <a href="https://github.com/remote-controlled-man/device-agent-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-arena-zh-dark-v17.svg"><img src="./assets/project-arena-zh-light-v17.svg" width="470" alt="DeviceAgent Arena"></picture></a>
-<p>模拟中文指令下的设备操作。工具超时后，Agent 会先查设备状态，还是把同一条指令再发一遍？评分同时检查操作记录和最终状态。</p>
+<p>模拟设备超时，看 Agent 会先查状态，还是把指令再发一遍。</p>
 <p><a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/V2_7_LAYERED_EXPERIMENT_REPORT.md">实验报告</a>  ·  <a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/REPRODUCING_V2_7.md">复现指南</a></p>
 </td></tr>
 </table>
