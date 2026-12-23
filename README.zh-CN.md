@@ -4,7 +4,7 @@
   <a href="#user-content-项目"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-projects-zh-dark-v16.svg"><img src="./assets/key-projects-zh-light-v16.svg" width="115" alt="项目"></picture></a>&nbsp;<a href="#user-content-开源贡献"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-opensource-zh-dark-v16.svg"><img src="./assets/key-opensource-zh-light-v16.svg" width="115" alt="开源贡献"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/steven-sidi-huang/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-linkedin-zh-dark-v16.svg"><img src="./assets/key-linkedin-zh-light-v16.svg" width="115" alt="LinkedIn"></picture></a>&nbsp;<a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-language-zh-dark-v16.svg"><img src="./assets/key-language-zh-light-v16.svg" width="115" alt="English"></picture></a>
 </p>
 
-我是 Steven，在港大读计算机科学硕士。平时给 AI Agent 写点工具，也给开源项目修 bug。有时候我还会把已经修好的 bug 翻出来，让 Codex 再修一遍，看看[改几行调试指令到底有没有用](https://remote-controlled-man.github.io/zh/blog/skillfit-upgrade/)。
+你好，我是 Steven，目前在香港大学读计算机科学硕士。平时主要做 AI Agent 相关的研究和开发，关注 Agent Harness、评测和自进化，最近也在看一些 Computer Use 和 Robot Use 方向的工作。喜欢开源，也乐于参与有意思的项目。
 
 **[个人网站 ↗](https://remote-controlled-man.github.io/zh/)**  ·  [街机版](https://remote-controlled-man.github.io/zh/arcade/)    [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 
