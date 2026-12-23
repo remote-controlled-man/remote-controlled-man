@@ -37,7 +37,7 @@
 
 ## 开源贡献
 
-### 197 个已合并 PR · 38 个上游项目
+### 199 个已合并 PR · 38 个上游项目
 
 <sub>截至 2026-12-23</sub>
 
@@ -64,7 +64,7 @@
 | **[DeepCode](https://github.com/HKUDS/DeepCode)**<br>[![DeepCode stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepCode/stargazers)<br><sub>研究与编程 Agent</sub> | **[3](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 检测 Paper2Code 工具循环时比较调用参数。 [#299](https://github.com/HKUDS/DeepCode/pull/299) 让 Goal 终端界面测试与执行中的任务同步。 [#298](https://github.com/HKUDS/DeepCode/pull/298) |
 | **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Agent 联网工具</sub> | **[8](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 识别 Reddit 拦截页，修复雪球美股类别代码和沪市基金行情查询。 [#965](https://github.com/Panniantong/Agent-Reach/pull/965) [#945](https://github.com/Panniantong/Agent-Reach/pull/945) [#984](https://github.com/Panniantong/Agent-Reach/pull/984) |
 | **[Cline](https://github.com/cline/cline)**<br>[![Cline stars](https://img.shields.io/github/stars/cline/cline?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/cline/cline/stargazers)<br><sub>AI 编程助手</sub> | **[1](https://github.com/cline/cline/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修正 CLI 开发指南中的 Bun 版本要求。 [#15544](https://github.com/cline/cline/pull/15544) |
-| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI 学习与研究平台</sub> | **[8](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复研究报告流式超时与记忆操作校验。 [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
+| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI 学习与研究平台</sub> | **[10](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复研究报告流式超时、Anki 导出丢失算符和填空线、重复日程匹配错误。 [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#3688](https://github.com/HKUDS/DeepTutor/pull/3688) [#3821](https://github.com/HKUDS/DeepTutor/pull/3821) |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**<br>[![Vibe-Trading stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/Vibe-Trading/stargazers)<br><sub>AI 交易 Agent</sub> | **[5](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 Agent 最终回答重试、文档数值证据识别和期权波动率年化。 [#2136](https://github.com/HKUDS/Vibe-Trading/pull/2136) [#2135](https://github.com/HKUDS/Vibe-Trading/pull/2135) [#1753](https://github.com/HKUDS/Vibe-Trading/pull/1753) |
 | **[Crush](https://github.com/charmbracelet/crush)**<br>[![Crush stars](https://img.shields.io/github/stars/charmbracelet/crush?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/charmbracelet/crush/stargazers)<br><sub>终端 AI 编程助手</sub> | **[3](https://github.com/charmbracelet/crush/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 避免浏览器启动器输出覆盖终端界面。 [#4235](https://github.com/charmbracelet/crush/pull/4235) |
 | **[Haystack](https://github.com/deepset-ai/haystack)**<br>[![Haystack stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/deepset-ai/haystack/stargazers)<br><sub>LLM 与 RAG 编排框架</sub> | **[3](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复流水线输入隔离、BM25 并发更新与快照恢复。 [#13619](https://github.com/deepset-ai/haystack/pull/13619) [#13674](https://github.com/deepset-ai/haystack/pull/13674) [#13696](https://github.com/deepset-ai/haystack/pull/13696) |
@@ -77,7 +77,7 @@
 | **[OpenLIT](https://github.com/openlit/openlit)**<br>[![OpenLIT stars](https://img.shields.io/github/stars/openlit/openlit?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openlit/openlit/stargazers)<br><sub>Agent 可观测性与评测</sub> | **[1](https://github.com/openlit/openlit/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 增加 OpenCode 集成，接入生命周期、Token 与成本遥测。 [#1591](https://github.com/openlit/openlit/pull/1591) |
 
 <details>
-<summary>展开全部 197 个已合并 PR · 38 个项目</summary>
+<summary>展开全部 199 个已合并 PR · 38 个项目</summary>
 <p>PR 数量和项目顺序核实于 2026-12-23。项目顺序由人工结合生态影响力、相关性和贡献内容调整；Star 徽章会自动更新。</p>
 <p><strong><a href="https://github.com/huggingface/transformers">Transformers</a> · 1 个 PR</strong></p>
 <ul>
@@ -284,8 +284,10 @@
 <ul>
 <li><a href="https://github.com/cline/cline/pull/15544">#15544</a> — 修正 CLI 开发指南，引导使用仓库锁定的 Bun 版本。</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 8 个 PR</strong></p>
+<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 10 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/HKUDS/DeepTutor/pull/3688">#3688</a> — 修复 Anki 导出时把算式中的星号和填空题的下划线误当成排版标记的问题。</li>
+<li><a href="https://github.com/HKUDS/DeepTutor/pull/3821">#3821</a> — 按准确的开始时间匹配重复日程，修复切换夏令时或两次日程仅隔一秒时无法单独编辑或删除的问题。</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/3458">#3458</a> — 生成研究报告正文时使用配置的流式空闲超时。</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2642">#2642</a> — 在修改前拒绝跨行记忆操作，避免保存后条目丢失。</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2630">#2630</a> — 为停滞的 labeled-step 模型流设置空闲超时并关闭已获取的流。</li>

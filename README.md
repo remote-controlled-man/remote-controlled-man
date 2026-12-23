@@ -37,7 +37,7 @@ Hi, I’m Steven! I’m a master’s student in Computer Science at the Universi
 
 ## Open-source contributions
 
-### 197 merged PRs · 38 upstream projects
+### 199 merged PRs · 38 upstream projects
 
 <sub>As of 2026-12-23</sub>
 
@@ -64,7 +64,7 @@ Hi, I’m Steven! I’m a master’s student in Computer Science at the Universi
 | **[DeepCode](https://github.com/HKUDS/DeepCode)**<br>[![DeepCode stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepCode/stargazers)<br><sub>Research and coding agents</sub> | **[3](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Compared tool arguments when detecting Paper2Code loops. [#299](https://github.com/HKUDS/DeepCode/pull/299) Synchronized the Goal TUI test with an active turn. [#298](https://github.com/HKUDS/DeepCode/pull/298) |
 | **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Web access for agents</sub> | **[8](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Detected blocked Reddit reads and fixed Xueqiu quotes for US share classes and Shanghai funds. [#965](https://github.com/Panniantong/Agent-Reach/pull/965) [#945](https://github.com/Panniantong/Agent-Reach/pull/945) [#984](https://github.com/Panniantong/Agent-Reach/pull/984) |
 | **[Cline](https://github.com/cline/cline)**<br>[![Cline stars](https://img.shields.io/github/stars/cline/cline?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/cline/cline/stargazers)<br><sub>AI coding agent</sub> | **[1](https://github.com/cline/cline/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Aligned CLI setup guidance with the pinned Bun version. [#15544](https://github.com/cline/cline/pull/15544) |
-| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI learning and research platform</sub> | **[8](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed stream timeouts for research reports and validation of memory operations. [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
+| **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI learning and research platform</sub> | **[10](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed research report stream timeouts, missing operators and blanks in Anki exports, and recurring event matching. [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#3688](https://github.com/HKUDS/DeepTutor/pull/3688) [#3821](https://github.com/HKUDS/DeepTutor/pull/3821) |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**<br>[![Vibe-Trading stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/Vibe-Trading/stargazers)<br><sub>AI trading agent</sub> | **[5](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed final-answer retry, document-number grounding, and options-volatility annualization. [#2136](https://github.com/HKUDS/Vibe-Trading/pull/2136) [#2135](https://github.com/HKUDS/Vibe-Trading/pull/2135) [#1753](https://github.com/HKUDS/Vibe-Trading/pull/1753) |
 | **[Crush](https://github.com/charmbracelet/crush)**<br>[![Crush stars](https://img.shields.io/github/stars/charmbracelet/crush?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/charmbracelet/crush/stargazers)<br><sub>Terminal-based AI coding agent</sub> | **[3](https://github.com/charmbracelet/crush/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Kept browser-launcher output from overwriting the terminal UI. [#4235](https://github.com/charmbracelet/crush/pull/4235) |
 | **[Haystack](https://github.com/deepset-ai/haystack)**<br>[![Haystack stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/deepset-ai/haystack/stargazers)<br><sub>LLM and RAG orchestration framework</sub> | **[3](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Fixed pipeline input isolation, concurrent BM25 updates, and snapshot restoration. [#13619](https://github.com/deepset-ai/haystack/pull/13619) [#13674](https://github.com/deepset-ai/haystack/pull/13674) [#13696](https://github.com/deepset-ai/haystack/pull/13696) |
@@ -77,7 +77,7 @@ Hi, I’m Steven! I’m a master’s student in Computer Science at the Universi
 | **[OpenLIT](https://github.com/openlit/openlit)**<br>[![OpenLIT stars](https://img.shields.io/github/stars/openlit/openlit?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openlit/openlit/stargazers)<br><sub>Agent observability and evaluation</sub> | **[1](https://github.com/openlit/openlit/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | Added OpenCode lifecycle, token and cost telemetry. [#1591](https://github.com/openlit/openlit/pull/1591) |
 
 <details>
-<summary>View all 197 merged PRs across 38 projects</summary>
+<summary>View all 199 merged PRs across 38 projects</summary>
 <p>PR counts and project order checked on 2026-12-23. Project order is curated by ecosystem impact, relevance, and contribution; star badges update automatically.</p>
 <p><strong><a href="https://github.com/huggingface/transformers">Transformers</a> · 1 merged</strong></p>
 <ul>
@@ -284,8 +284,10 @@ Hi, I’m Steven! I’m a master’s student in Computer Science at the Universi
 <ul>
 <li><a href="https://github.com/cline/cline/pull/15544">#15544</a> — Corrected the CLI development guide to reference the repository-pinned Bun version.</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 8 merged</strong></p>
+<p><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> · 10 merged</strong></p>
 <ul>
+<li><a href="https://github.com/HKUDS/DeepTutor/pull/3688">#3688</a> — Preserved asterisks in formulas and underscores in fill-in-the-blank questions when exporting Anki cards.</li>
+<li><a href="https://github.com/HKUDS/DeepTutor/pull/3821">#3821</a> — Matched recurring events by exact start time so individual entries can be edited or deleted across a daylight saving change or when just one second apart.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/3458">#3458</a> — Applied the configured stream idle timeout while generating research report prose.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2642">#2642</a> — Rejected multiline memory operations before they could corrupt stored entries.</li>
 <li><a href="https://github.com/HKUDS/DeepTutor/pull/2630">#2630</a> — Added idle timeouts to stalled labeled-step model streams and closed acquired streams.</li>
