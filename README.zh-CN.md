@@ -4,24 +4,40 @@
   <a href="#user-content-项目"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-projects-zh-dark-v16.svg"><img src="./assets/key-projects-zh-light-v16.svg" width="115" alt="项目"></picture></a>&nbsp;<a href="#user-content-开源贡献"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-opensource-zh-dark-v16.svg"><img src="./assets/key-opensource-zh-light-v16.svg" width="115" alt="开源贡献"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/steven-sidi-huang/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-linkedin-zh-dark-v16.svg"><img src="./assets/key-linkedin-zh-light-v16.svg" width="115" alt="LinkedIn"></picture></a>&nbsp;<a href="./README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/key-language-zh-dark-v16.svg"><img src="./assets/key-language-zh-light-v16.svg" width="115" alt="English"></picture></a>
 </p>
 
-我在香港大学读计算机科学硕士，目前在[蚂蚁集团](https://www.antgroup.com/)实习，之前在[细胞壁（Cybopal）](https://cybopal.com/)和[快手](https://www.kuaishou.com/)实习过。我关注 AI Agent 的构建与评测，尤其对 Agent Harness、工具使用，以及 Agent 如何从反馈中改进感兴趣。平时也会做一些开源项目，给感兴趣的项目贡献代码。
+我在香港大学读计算机科学硕士，目前在[蚂蚁集团](https://www.antgroup.com/)实习，之前在[细胞壁（Cybopal）](https://cybopal.com/)和[快手](https://www.kuaishou.com/)实习过。我主要做 Agent 的工具调用和评测。最近在试[让编程 Agent 给下一次任务留笔记](https://remote-controlled-man.github.io/zh/blog/agent-rsi/)，看看算上写笔记的开销，总共能不能少调几次模型。
 
-邮箱 · [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
+**[个人网站 ↗](https://remote-controlled-man.github.io/zh/)**  ·  [街机版](https://remote-controlled-man.github.io/zh/arcade/)    [huangshuaidi666@gmail.com](mailto:huangshuaidi666@gmail.com)
 
 ## 项目
 
 <table>
 <tr><td width="100%">
 <a href="https://github.com/remote-controlled-man/skillfit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skillfit-zh-dark-v17.svg"><img src="./assets/project-skillfit-zh-light-v17.svg" width="470" alt="skillfit"></picture></a>
-<p>用配对 A/B 测试比较 Agent Skill、规则文件和 MCP 配置，记录任务质量、触发情况与 Token 成本；也可在本地查看 Skill 使用情况。可从 npm 安装。</p>
+<p>在 Codex CLI、Claude Code 或 Kimi Code 里用新旧两版 Skill 跑同一批任务，找出原本能通过、改完却失败的任务，逐题对比耗时和 Token 用量。</p>
 <p><a href="https://github.com/remote-controlled-man/skillfit/blob/main/benches/contrib/oss-mcp-use-utf8/README.md">复现案例</a>  ·  <a href="https://github.com/remote-controlled-man/skillfit/blob/main/docs/reference/metrics.md">评测方法</a></p>
 </td></tr>
 </table>
 
 <table>
 <tr><td width="100%">
+<a href="https://github.com/remote-controlled-man/opencode-mcp-output"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-replyfold-zh-dark-v17.svg"><img src="./assets/project-replyfold-zh-light-v17.svg" width="470" alt="Replyfold"></picture></a>
+<p><a href="https://github.com/remote-controlled-man/mcp-output-probe">MCP Output Probe</a> 能查出模型收到了哪些工具输出。在 OpenCode 的图表测试里，Direct 漏了 JSON，Code Mode 漏了 SVG 文本。Replyfold 让两种模式都能传齐文字、图片和 JSON。</p>
+<p><a href="https://github.com/remote-controlled-man/mcp-output-probe/blob/main/examples/compatibility.md">客户端对比</a>  ·  <a href="https://github.com/remote-controlled-man/opencode-mcp-output/blob/main/docs/real-tools.md">图表实测</a></p>
+</td></tr>
+</table>
+
+<table>
+<tr><td width="100%">
+<a href="https://github.com/remote-controlled-man/roborundiff"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-roborundiff-zh-dark-v17.svg"><img src="./assets/project-roborundiff-zh-light-v17.svg" width="470" alt="RoboRunDiff"></picture></a>
+<p>把两次机器人评测的日志按起始场景配对，找出哪些任务退步了。比如两次摆鞋都得了零分，第二次 Agent 却报告自己成功了。</p>
+<p><a href="https://github.com/remote-controlled-man/roborundiff/blob/main/README.zh-CN.md#快速体验">离线演示</a>  ·  <a href="https://github.com/remote-controlled-man/roborundiff/blob/main/docs/evidence.md">复算 3,200 对记录</a></p>
+</td></tr>
+</table>
+
+<table>
+<tr><td width="100%">
 <a href="https://github.com/remote-controlled-man/device-agent-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-arena-zh-dark-v17.svg"><img src="./assets/project-arena-zh-light-v17.svg" width="470" alt="DeviceAgent Arena"></picture></a>
-<p>用于评测 Agent 中文工具调用能力的实验环境，任务中的操作会改变后续状态。通过模拟状态和故障，评估最终结果与执行过程，也探索小模型训练和任务执行。</p>
+<p>模拟中文指令下的设备操作。工具超时后，Agent 会先查设备状态，还是把同一条指令再发一遍？评分同时检查操作记录和最终状态。</p>
 <p><a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/V2_7_LAYERED_EXPERIMENT_REPORT.md">实验报告</a>  ·  <a href="https://github.com/remote-controlled-man/device-agent-arena/blob/main/docs/REPRODUCING_V2_7.md">复现指南</a></p>
 </td></tr>
 </table>
@@ -30,9 +46,9 @@
 
 ## 开源贡献
 
-### 188 个已合并 PR · 37 个上游项目
+### 197 个已合并 PR · 38 个上游项目
 
-<sub>截至 2026-12-20</sub>
+<sub>截至 2026-12-23</sub>
 
 | 项目 | PR | 代表贡献 |
 | :--- | :---: | :--- |
@@ -43,18 +59,19 @@
 | **[TorchRL](https://github.com/pytorch/rl)**<br>[![TorchRL stars](https://img.shields.io/github/stars/pytorch/rl?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/pytorch/rl/stargazers)<br><sub>PyTorch 强化学习库</sub> | **[1](https://github.com/pytorch/rl/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修正 Pendulum 快速入门中的策略观测示例。 [#4856](https://github.com/pytorch/rl/pull/4856) |
 | **[FastEmbed](https://github.com/qdrant/fastembed)**<br>[![FastEmbed stars](https://img.shields.io/github/stars/qdrant/fastembed?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/qdrant/fastembed/stargazers)<br><sub>向量嵌入模型推理</sub> | **[2](https://github.com/qdrant/fastembed/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 miniCOIL 稀疏索引冲突和 JPEG 方向相关的解码尺寸。 [#881](https://github.com/qdrant/fastembed/pull/881) [#911](https://github.com/qdrant/fastembed/pull/911) |
 | **[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)**<br>[![llama-cpp-python stars](https://img.shields.io/github/stars/abetlen/llama-cpp-python?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/abetlen/llama-cpp-python/stargazers)<br><sub>本地模型推理的 Python 接口</sub> | **[2](https://github.com/abetlen/llama-cpp-python/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复磁盘缓存读取和上下文容量相关问题。 [#2436](https://github.com/abetlen/llama-cpp-python/pull/2436) [#2423](https://github.com/abetlen/llama-cpp-python/pull/2423) |
-| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>检索增强生成框架</sub> | **[31](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 完善检索评测、Ollama 流式重试和图谱导出清理。 [#5127](https://github.com/HKUDS/LightRAG/pull/5127) [#5137](https://github.com/HKUDS/LightRAG/pull/5137) [#5368](https://github.com/HKUDS/LightRAG/pull/5368) |
+| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br>[![LightRAG stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/LightRAG/stargazers)<br><sub>检索增强生成框架</sub> | **[32](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 完善检索评测、Ollama 流式重试和图谱导出清理。 [#5127](https://github.com/HKUDS/LightRAG/pull/5127) [#5137](https://github.com/HKUDS/LightRAG/pull/5137) [#5368](https://github.com/HKUDS/LightRAG/pull/5368) |
 | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>[![Semantic Kernel stars](https://img.shields.io/github/stars/microsoft/semantic-kernel?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/microsoft/semantic-kernel/stargazers)<br><sub>Agent 与 AI 编排 SDK</sub> | **[1](https://github.com/microsoft/semantic-kernel/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复异步步骤执行期间的本地流程输入处理。 [#14760](https://github.com/microsoft/semantic-kernel/pull/14760) |
 | **[AgentField](https://github.com/Agent-Field/agentfield)**<br>[![AgentField stars](https://img.shields.io/github/stars/Agent-Field/agentfield?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Agent-Field/agentfield/stargazers)<br><sub>Agent 后端框架</sub> | **[28](https://github.com/Agent-Field/agentfield/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 增加 Harness 预检，修复取消清理、流式读取错误和记忆值类型。 [#1069](https://github.com/Agent-Field/agentfield/pull/1069) [#1180](https://github.com/Agent-Field/agentfield/pull/1180) [#1203](https://github.com/Agent-Field/agentfield/pull/1203) [#1199](https://github.com/Agent-Field/agentfield/pull/1199) |
 | **[Pipecat](https://github.com/pipecat-ai/pipecat)**<br>[![Pipecat stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/pipecat-ai/pipecat/stargazers)<br><sub>实时语音与多模态 Agent 框架</sub> | **[3](https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复音频录制、语音片段长度及图像帧序列化。 [#7194](https://github.com/pipecat-ai/pipecat/pull/7194) [#7193](https://github.com/pipecat-ai/pipecat/pull/7193) [#5880](https://github.com/pipecat-ai/pipecat/pull/5880) |
-| **[ViMax](https://github.com/HKUDS/ViMax)**<br>[![ViMax stars](https://img.shields.io/github/stars/HKUDS/ViMax?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/ViMax/stargazers)<br><sub>Agent 视频生成框架</sub> | **[4](https://github.com/HKUDS/ViMax/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复相机规划、视频宽高比一致性和媒体下载中断问题。 [#100](https://github.com/HKUDS/ViMax/pull/100) [#104](https://github.com/HKUDS/ViMax/pull/104) [#99](https://github.com/HKUDS/ViMax/pull/99) |
+| **[ViMax](https://github.com/HKUDS/ViMax)**<br>[![ViMax stars](https://img.shields.io/github/stars/HKUDS/ViMax?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/ViMax/stargazers)<br><sub>Agent 视频生成框架</sub> | **[6](https://github.com/HKUDS/ViMax/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复大型项目中分镜无法编辑的问题，补充渲染前的场景检查并修复镜头规划。 [#101](https://github.com/HKUDS/ViMax/pull/101) [#107](https://github.com/HKUDS/ViMax/pull/107) [#100](https://github.com/HKUDS/ViMax/pull/100) |
 | **[DeepEval](https://github.com/confident-ai/deepeval)**<br>[![DeepEval stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/confident-ai/deepeval/stargazers)<br><sub>大模型评测框架</sub> | **[1](https://github.com/confident-ai/deepeval/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 序列化失败时保留已有的数据集导出文件。 [#3791](https://github.com/confident-ai/deepeval/pull/3791) |
+| **[Opik](https://github.com/comet-ml/opik)**<br>[![Opik stars](https://img.shields.io/github/stars/comet-ml/opik?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/comet-ml/opik/stargazers)<br><sub>大模型评测与可观测性</sub> | **[1](https://github.com/comet-ml/opik/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 Python SDK 切换 JSON 编码器时重复转换同一对象的问题。 [#9592](https://github.com/comet-ml/opik/pull/9592) |
 | **[RTK](https://github.com/rtk-ai/rtk)**<br>[![RTK stars](https://img.shields.io/github/stars/rtk-ai/rtk?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/rtk-ai/rtk/stargazers)<br><sub>开发命令输出压缩工具</sub> | **[2](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 避免已有代理路由时启动多余的守护进程，并说明 Remote Control 的兼容性。 [#5101](https://github.com/rtk-ai/rtk/pull/5101) [#5098](https://github.com/rtk-ai/rtk/pull/5098) |
-| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP 服务框架</sub> | **[27](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 OpenAPI 参数编码、资源读取取消和会话就绪等待。 [#694](https://github.com/punkpeye/fastmcp/pull/694) [#698](https://github.com/punkpeye/fastmcp/pull/698) [#651](https://github.com/punkpeye/fastmcp/pull/651) [#648](https://github.com/punkpeye/fastmcp/pull/648) |
+| **[FastMCP](https://github.com/punkpeye/fastmcp)**<br>[![FastMCP stars](https://img.shields.io/github/stars/punkpeye/fastmcp?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/punkpeye/fastmcp/stargazers)<br><sub>TypeScript MCP 服务框架</sub> | **[28](https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复工具发现、OpenAPI 参数编码和资源读取取消问题。 [#706](https://github.com/punkpeye/fastmcp/pull/706) [#694](https://github.com/punkpeye/fastmcp/pull/694) [#698](https://github.com/punkpeye/fastmcp/pull/698) [#651](https://github.com/punkpeye/fastmcp/pull/651) |
 | **[MCP Go](https://github.com/mark3labs/mcp-go)**<br>[![MCP Go stars](https://img.shields.io/github/stars/mark3labs/mcp-go?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/mark3labs/mcp-go/stargazers)<br><sub>MCP 的 Go SDK</sub> | **[7](https://github.com/mark3labs/mcp-go/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 让 MCP 工具 Schema 与 Go JSON 标签及 string 选项保持一致。 [#1333](https://github.com/mark3labs/mcp-go/pull/1333) [#1251](https://github.com/mark3labs/mcp-go/pull/1251) |
-| **[MCPHub](https://github.com/samanhappy/mcphub)**<br>[![MCPHub stars](https://img.shields.io/github/stars/samanhappy/mcphub?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/samanhappy/mcphub/stargazers)<br><sub>MCP 网关与管理平台</sub> | **[7](https://github.com/samanhappy/mcphub/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 OpenAPI Schema 引用、查询编码和 CLI JSON 输出。 [#1814](https://github.com/samanhappy/mcphub/pull/1814) [#1845](https://github.com/samanhappy/mcphub/pull/1845) [#1861](https://github.com/samanhappy/mcphub/pull/1861) |
+| **[MCPHub](https://github.com/samanhappy/mcphub)**<br>[![MCPHub stars](https://img.shields.io/github/stars/samanhappy/mcphub?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/samanhappy/mcphub/stargazers)<br><sub>MCP 网关与管理平台</sub> | **[8](https://github.com/samanhappy/mcphub/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 避免读取提示词时服务被提前关闭，修复 OpenAPI 引用解析和查询参数编码。 [#1921](https://github.com/samanhappy/mcphub/pull/1921) [#1814](https://github.com/samanhappy/mcphub/pull/1814) [#1845](https://github.com/samanhappy/mcphub/pull/1845) |
 | **[DeepCode](https://github.com/HKUDS/DeepCode)**<br>[![DeepCode stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepCode/stargazers)<br><sub>研究与编程 Agent</sub> | **[3](https://github.com/HKUDS/DeepCode/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 检测 Paper2Code 工具循环时比较调用参数。 [#299](https://github.com/HKUDS/DeepCode/pull/299) 让 Goal 终端界面测试与执行中的任务同步。 [#298](https://github.com/HKUDS/DeepCode/pull/298) |
-| **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Agent 联网工具</sub> | **[5](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复登录编码、公共检索重复请求和 V2EX 超时回退。 [#925](https://github.com/Panniantong/Agent-Reach/pull/925) [#916](https://github.com/Panniantong/Agent-Reach/pull/916) [#902](https://github.com/Panniantong/Agent-Reach/pull/902) |
+| **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**<br>[![Agent Reach stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/Panniantong/Agent-Reach/stargazers)<br><sub>Agent 联网工具</sub> | **[8](https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 识别 Reddit 拦截页，修复雪球美股类别代码和沪市基金行情查询。 [#965](https://github.com/Panniantong/Agent-Reach/pull/965) [#945](https://github.com/Panniantong/Agent-Reach/pull/945) [#984](https://github.com/Panniantong/Agent-Reach/pull/984) |
 | **[Cline](https://github.com/cline/cline)**<br>[![Cline stars](https://img.shields.io/github/stars/cline/cline?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/cline/cline/stargazers)<br><sub>AI 编程助手</sub> | **[1](https://github.com/cline/cline/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修正 CLI 开发指南中的 Bun 版本要求。 [#15544](https://github.com/cline/cline/pull/15544) |
 | **[DeepTutor](https://github.com/HKUDS/DeepTutor)**<br>[![DeepTutor stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/DeepTutor/stargazers)<br><sub>AI 学习与研究平台</sub> | **[8](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复研究报告流式超时与记忆操作校验。 [#3458](https://github.com/HKUDS/DeepTutor/pull/3458) [#2642](https://github.com/HKUDS/DeepTutor/pull/2642) |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**<br>[![Vibe-Trading stars](https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/HKUDS/Vibe-Trading/stargazers)<br><sub>AI 交易 Agent</sub> | **[5](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 修复 Agent 最终回答重试、文档数值证据识别和期权波动率年化。 [#2136](https://github.com/HKUDS/Vibe-Trading/pull/2136) [#2135](https://github.com/HKUDS/Vibe-Trading/pull/2135) [#1753](https://github.com/HKUDS/Vibe-Trading/pull/1753) |
@@ -69,8 +86,8 @@
 | **[OpenLIT](https://github.com/openlit/openlit)**<br>[![OpenLIT stars](https://img.shields.io/github/stars/openlit/openlit?style=flat&label=%E2%98%85&color=496e64&cacheSeconds=3600)](https://github.com/openlit/openlit/stargazers)<br><sub>Agent 可观测性与评测</sub> | **[1](https://github.com/openlit/openlit/pulls?q=is%3Apr+is%3Amerged+author%3Aremote-controlled-man)** | 增加 OpenCode 集成，接入生命周期、Token 与成本遥测。 [#1591](https://github.com/openlit/openlit/pull/1591) |
 
 <details>
-<summary>展开全部 188 个已合并 PR · 37 个项目</summary>
-<p>PR 数量和项目顺序核实于 2026-12-20。项目顺序由人工结合生态影响力、相关性和贡献内容调整；Star 徽章会自动更新。</p>
+<summary>展开全部 197 个已合并 PR · 38 个项目</summary>
+<p>PR 数量和项目顺序核实于 2026-12-23。项目顺序由人工结合生态影响力、相关性和贡献内容调整；Star 徽章会自动更新。</p>
 <p><strong><a href="https://github.com/huggingface/transformers">Transformers</a> · 1 个 PR</strong></p>
 <ul>
 <li><a href="https://github.com/huggingface/transformers/pull/50616">#50616</a> — 修复 Qwen3 Omni 处理器中的音频参数传递。</li>
@@ -101,8 +118,9 @@
 <li><a href="https://github.com/abetlen/llama-cpp-python/pull/2436">#2436</a> — 根据原生上下文容量分配 Python 缓冲区。</li>
 <li><a href="https://github.com/abetlen/llama-cpp-python/pull/2423">#2423</a> — 读取磁盘缓存时保留缓存条目，以便后续复用。</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 31 个 PR</strong></p>
+<p><strong><a href="https://github.com/HKUDS/LightRAG">LightRAG</a> · 32 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/HKUDS/LightRAG/pull/5473">#5473</a> — 从旧版 RTF 文档提取正文时跳过隐藏文字。</li>
 <li><a href="https://github.com/HKUDS/LightRAG/pull/5368">#5368</a> — 图谱导出或差异报告写入失败后清理不完整文件。</li>
 <li><a href="https://github.com/HKUDS/LightRAG/pull/5332">#5332</a> — 修正 Core 指南中的异步文档插入示例。</li>
 <li><a href="https://github.com/HKUDS/LightRAG/pull/5264">#5264</a> — 将空 JSON 响应作为 API 错误报告。</li>
@@ -176,8 +194,10 @@
 <li><a href="https://github.com/pipecat-ai/pipecat/pull/5880">#5880</a> — 在工作进程消息传递中保留图像帧尺寸。</li>
 <li><a href="https://github.com/pipecat-ai/pipecat/pull/7194">#7194</a> — 录制分轨音频时正确将双声道 Agent 输出混为单声道。</li>
 </ul>
-<p><strong><a href="https://github.com/HKUDS/ViMax">ViMax</a> · 4 个 PR</strong></p>
+<p><strong><a href="https://github.com/HKUDS/ViMax">ViMax</a> · 6 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/HKUDS/ViMax/pull/101">#101</a> — 项目文件超过网页端的 400 个展示上限后，仍可编辑和重新生成分镜。</li>
+<li><a href="https://github.com/HKUDS/ViMax/pull/107">#107</a> — 在 Idea2Video 开始渲染前检查分镜计划是否遗漏了剧本中的场景。</li>
 <li><a href="https://github.com/HKUDS/ViMax/pull/104">#104</a> — 在 Code to Video 渲染后保持项目宽高比一致。</li>
 <li><a href="https://github.com/HKUDS/ViMax/pull/100">#100</a> — 避免相机参考帧与镜头之间的循环等待。</li>
 <li><a href="https://github.com/HKUDS/ViMax/pull/99">#99</a> — 下载中断时避免留下不完整的媒体文件，并保留已有的完整镜头。</li>
@@ -187,13 +207,18 @@
 <ul>
 <li><a href="https://github.com/confident-ai/deepeval/pull/3791">#3791</a> — 序列化失败时保留已有的数据集导出文件。</li>
 </ul>
+<p><strong><a href="https://github.com/comet-ml/opik">Opik</a> · 1 个 PR</strong></p>
+<ul>
+<li><a href="https://github.com/comet-ml/opik/pull/9592">#9592</a> — Python SDK 回退到标准库编码器时复用已成功转换的 JSON，避免同一对象被重复序列化。</li>
+</ul>
 <p><strong><a href="https://github.com/rtk-ai/rtk">RTK</a> · 2 个 PR</strong></p>
 <ul>
 <li><a href="https://github.com/rtk-ai/rtk/pull/5101">#5101</a> — 在已有其他代理路由时跳过无用的 RTK 守护进程。</li>
 <li><a href="https://github.com/rtk-ai/rtk/pull/5098">#5098</a> — 在代理设置中说明 Claude Code Remote Control 的兼容性及恢复方式。</li>
 </ul>
-<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 27 个 PR</strong></p>
+<p><strong><a href="https://github.com/punkpeye/fastmcp">FastMCP</a> · 28 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/punkpeye/fastmcp/pull/706">#706</a> — 修复 JSON Schema 的类型数组包含 object 时工具仍未出现在列表中的问题。</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/700">#700</a> — 启动 CLI 调试工具前校验工具名称。</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/698">#698</a> — 正确编码以空格分隔的 OpenAPI 查询数组。</li>
 <li><a href="https://github.com/punkpeye/fastmcp/pull/694">#694</a> — 将展开的表单对象序列化为独立字段。</li>
@@ -232,8 +257,9 @@
 <li><a href="https://github.com/mark3labs/mcp-go/pull/1248">#1248</a> — 选择资源处理器前检查模板变量是否匹配。</li>
 <li><a href="https://github.com/mark3labs/mcp-go/pull/1246">#1246</a> — 保存 Schema 缓存前拒绝格式错误的 JSON。</li>
 </ul>
-<p><strong><a href="https://github.com/samanhappy/mcphub">MCPHub</a> · 7 个 PR</strong></p>
+<p><strong><a href="https://github.com/samanhappy/mcphub">MCPHub</a> · 8 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/samanhappy/mcphub/pull/1921">#1921</a> — 避免按需启动的 MCP 服务在处理 prompts/get 请求时被空闲计时器关闭。</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1861">#1861</a> — 服务和分组变更命令在指定 JSON 输出时返回有效 JSON。</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1845">#1845</a> — 正确处理 OpenAPI 查询参数中不展开的表单数组。</li>
 <li><a href="https://github.com/samanhappy/mcphub/pull/1814">#1814</a> — 导出 OpenAPI Schema 时正确解析转义后的定义名。</li>
@@ -252,8 +278,11 @@
 <ul>
 <li><a href="https://github.com/flet-dev/flet/pull/7065">#7065</a> — 取消客户端方法调用后清理残留的响应数据。</li>
 </ul>
-<p><strong><a href="https://github.com/Panniantong/Agent-Reach">Agent Reach</a> · 5 个 PR</strong></p>
+<p><strong><a href="https://github.com/Panniantong/Agent-Reach">Agent Reach</a> · 8 个 PR</strong></p>
 <ul>
+<li><a href="https://github.com/Panniantong/Agent-Reach/pull/984">#984</a> — 修复查询上海基金行情时将无前缀的六位代码误判为深市的问题。</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach/pull/965">#965</a> — 避免将 Reddit 的网络拦截页当成正常内容返回。</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach/pull/945">#945</a> — 保留雪球行情与搜索结果中 BRK.B 等美股代码的类别后缀。</li>
 <li><a href="https://github.com/Panniantong/Agent-Reach/pull/925">#925</a> — 让交互式登录子进程使用 UTF-8，避免 GBK 控制台无法输出二维码提示。</li>
 <li><a href="https://github.com/Panniantong/Agent-Reach/pull/924">#924</a> — 将无交易所前缀的 920 开头股票代码路由到北交所。</li>
 <li><a href="https://github.com/Panniantong/Agent-Reach/pull/916">#916</a> — 避免公共网页优先检索失败后重复发送相同请求。</li>
